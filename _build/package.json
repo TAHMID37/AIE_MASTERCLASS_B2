@@ -1,0 +1,6 @@
+{
+  "name": "masterclass-build",
+  "private": true,
+  "description": "Builds the AI Engineering MasterClass decks",
+  "dependencies": { "pptxgenjs": "3.12.0" }
+}

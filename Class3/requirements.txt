@@ -1,0 +1,9 @@
+# AI Engineering MasterClass - Class 3
+groq>=1.7
+python-dotenv>=1.0
+requests>=2.32
+numpy>=1.26
+tiktoken>=0.8
+model2vec>=0.4
+matplotlib>=3.8
+ipykernel>=6.29

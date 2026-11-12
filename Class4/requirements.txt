@@ -1,0 +1,6 @@
+# AI Engineering MasterClass - Class 4
+groq>=1.7
+python-dotenv>=1.0
+requests>=2.32
+pydantic>=2.7
+ipykernel>=6.29

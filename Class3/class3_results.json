@@ -1,0 +1,242 @@
+{
+  "bangla_tax": [
+    {
+      "pair": "capital",
+      "tokeniser": "GPT-4 era (cl100k)",
+      "en": 28,
+      "bn": 132,
+      "tax": 4.71
+    },
+    {
+      "pair": "capital",
+      "tokeniser": "gpt-oss (o200k)",
+      "en": 27,
+      "bn": 35,
+      "tax": 1.3
+    },
+    {
+      "pair": "capital",
+      "tokeniser": "billed: openai/gpt-oss-20b",
+      "en": 27,
+      "bn": 35,
+      "tax": 1.3
+    },
+    {
+      "pair": "capital",
+      "tokeniser": "billed: qwen/qwen3.8-27b",
+      "en": 28,
+      "bn": 45,
+      "tax": 1.61
+    },
+    {
+      "pair": "support",
+      "tokeniser": "GPT-4 era (cl100k)",
+      "en": 16,
+      "bn": 74,
+      "tax": 4.62
+    },
+    {
+      "pair": "support",
+      "tokeniser": "gpt-oss (o200k)",
+      "en": 16,
+      "bn": 23,
+      "tax": 1.44
+    },
+    {
+      "pair": "support",
+      "tokeniser": "billed: openai/gpt-oss-20b",
+      "en": 16,
+      "bn": 23,
+      "tax": 1.44
+    },
+    {
+      "pair": "support",
+      "tokeniser": "billed: qwen/qwen3.8-27b",
+      "en": 16,
+      "bn": 30,
+      "tax": 1.88
+    }
+  ],
+  "eval": [
+    {
+      "model": "openai/gpt-oss-20b",
+      "task": "arithmetic",
+      "expected": "391",
+      "got": "391",
+      "finish": "stop",
+      "correct": true,
+      "cost": 1.2450000000000001e-05,
+      "seconds": 0.5
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "task": "count letters",
+      "expected": "3",
+      "got": "3",
+      "finish": "stop",
+      "correct": true,
+      "cost": 1.635e-05,
+      "seconds": 0.25
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "task": "reverse",
+      "expected": "noitasinekot",
+      "got": "noitazisnetok",
+      "finish": "stop",
+      "correct": false,
+      "cost": 2.9399999999999996e-05,
+      "seconds": 0.19
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "task": "extract",
+      "expected": "rahim.uddin@example.com.bd",
+      "got": "rahim.uddin@example.com.bd",
+      "finish": "stop",
+      "correct": true,
+      "cost": 1.395e-05,
+      "seconds": 0.68
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "task": "bangla sentiment",
+      "expected": "negative",
+      "got": "negative",
+      "finish": "stop",
+      "correct": true,
+      "cost": 1.38e-05,
+      "seconds": 0.46
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "task": "bangla fact",
+      "expected": "ঢাকা",
+      "got": "ঢাকা",
+      "finish": "stop",
+      "correct": true,
+      "cost": 1.1475e-05,
+      "seconds": 0.92
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "task": "arithmetic",
+      "expected": "391",
+      "got": "391",
+      "finish": "stop",
+      "correct": true,
+      "cost": 2.4900000000000002e-05,
+      "seconds": 0.48
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "task": "count letters",
+      "expected": "3",
+      "got": "3",
+      "finish": "stop",
+      "correct": true,
+      "cost": 4.17e-05,
+      "seconds": 0.81
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "task": "reverse",
+      "expected": "noitasinekot",
+      "got": "noitasinekot",
+      "finish": "stop",
+      "correct": true,
+      "cost": 0.0001218,
+      "seconds": 0.76
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "task": "extract",
+      "expected": "rahim.uddin@example.com.bd",
+      "got": "rahim.uddin@example.com.bd",
+      "finish": "stop",
+      "correct": true,
+      "cost": 2.8499999999999998e-05,
+      "seconds": 0.26
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "task": "bangla sentiment",
+      "expected": "negative",
+      "got": "negative",
+      "finish": "stop",
+      "correct": true,
+      "cost": 3.36e-05,
+      "seconds": 0.44
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "task": "bangla fact",
+      "expected": "ঢাকা",
+      "got": "ঢাকা",
+      "finish": "stop",
+      "correct": true,
+      "cost": 2.8349999999999998e-05,
+      "seconds": 0.48
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "task": "arithmetic",
+      "expected": "391",
+      "got": "391",
+      "finish": "stop",
+      "correct": true,
+      "cost": 3.92e-05,
+      "seconds": 0.12
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "task": "count letters",
+      "expected": "3",
+      "got": "3",
+      "finish": "stop",
+      "correct": true,
+      "cost": 3.28e-05,
+      "seconds": 0.11
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "task": "reverse",
+      "expected": "noitasinekot",
+      "got": "noitaciznot",
+      "finish": "stop",
+      "correct": false,
+      "cost": 5.0400000000000005e-05,
+      "seconds": 0.11
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "task": "extract",
+      "expected": "rahim.uddin@example.com.bd",
+      "got": "rahim.uddin@example.com.bd",
+      "finish": "stop",
+      "correct": true,
+      "cost": 6.56e-05,
+      "seconds": 0.4
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "task": "bangla sentiment",
+      "expected": "negative",
+      "got": "negative",
+      "finish": "stop",
+      "correct": true,
+      "cost": 6.96e-05,
+      "seconds": 0.12
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "task": "bangla fact",
+      "expected": "ঢাকা",
+      "got": "ঢাকা",
+      "finish": "stop",
+      "correct": true,
+      "cost": 4.32e-05,
+      "seconds": 0.11
+    }
+  ]
+}
