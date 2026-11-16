@@ -1,0 +1,30 @@
+[
+ {
+  "n": 200,
+  "cat": 37,
+  "want": 10,
+  "got": 10,
+  "prompt_tokens": 3901
+ },
+ {
+  "n": 200,
+  "cat": 73,
+  "want": 4,
+  "got": 4,
+  "prompt_tokens": 3901
+ },
+ {
+  "n": 200,
+  "cat": 137,
+  "want": 12,
+  "got": 12,
+  "prompt_tokens": 3901
+ },
+ {
+  "n": 200,
+  "cat": 173,
+  "want": 6,
+  "got": 6,
+  "prompt_tokens": 3901
+ }
+]

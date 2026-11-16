@@ -1,0 +1,7 @@
+# AI Engineering MasterClass - Class 5
+groq>=1.7
+python-dotenv>=1.0
+requests>=2.32
+tiktoken>=0.8
+matplotlib>=3.8
+ipykernel>=6.29

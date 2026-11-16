@@ -1,0 +1,66 @@
+{
+  "conversation_tokens_per_call": [
+    127,
+    195,
+    256,
+    312,
+    348,
+    392
+  ],
+  "stale_policy": {
+    "current policy only": "No, 7 days.",
+    "stale policy only": "Yes, 30 days.",
+    "stale first, current last": "No, 7 days.",
+    "current first, stale last": "No, 30 days."
+  },
+  "compaction": [
+    {
+      "round": 1,
+      "summary_keeps": [
+        "delivery address",
+        "after 6pm",
+        "refund to bKash"
+      ],
+      "notes_keep": [
+        "delivery address",
+        "after 6pm",
+        "refund to bKash"
+      ],
+      "summary_tokens": 48,
+      "notes_tokens": 47
+    },
+    {
+      "round": 2,
+      "summary_keeps": [
+        "refund to bKash"
+      ],
+      "notes_keep": [
+        "delivery address",
+        "after 6pm",
+        "refund to bKash",
+        "discount code"
+      ],
+      "summary_tokens": 55,
+      "notes_tokens": 83
+    },
+    {
+      "round": 3,
+      "summary_keeps": [
+        "refund to bKash",
+        "phone number",
+        "second order"
+      ],
+      "notes_keep": [
+        "delivery address",
+        "after 6pm",
+        "refund to bKash",
+        "discount code",
+        "phone number",
+        "second order"
+      ],
+      "summary_tokens": 71,
+      "notes_tokens": 131
+    }
+  ],
+  "spent_usd": 0.0008772750000000001
+}

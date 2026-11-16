@@ -2,7 +2,7 @@
 # Usage: ./build_deck.sh 3      builds Class 3: pptx + pdf, copied into ../Class3/
 set -euo pipefail
 n="$1"; here="$(cd "$(dirname "$0")" && pwd)"; src="$here/class$n"
-dest="$here/../Class$n"; [ "$n" = "1" ] && dest="$here/.."
+dest="$here/../Class-$n"; [ -d "$dest" ] || dest="$here/../Class$n"   # Class-N is the repo convention
 [ -d "$here/node_modules/pptxgenjs" ] || (cd "$here" && npm install --silent)
 cd "$src" && NODE_PATH="$here/node_modules" node gen.js
 f="AI-Engineering-MasterClass-Class-$n.pptx"
