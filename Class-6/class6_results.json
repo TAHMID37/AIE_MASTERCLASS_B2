@@ -1,0 +1,46 @@
+{
+  "v2": {
+    "correct": 35,
+    "of": 40,
+    "failures": [
+      "T12",
+      "T14",
+      "T16",
+      "T24",
+      "T33"
+    ]
+  },
+  "v3": {
+    "correct": 37,
+    "of": 40,
+    "fixed": [
+      "T16",
+      "T24",
+      "T33"
+    ],
+    "broke": [
+      "T37"
+    ]
+  },
+  "categories": {
+    "two orders in one message": 1,
+    "label definition unclear": 1,
+    "older Bangla-digit order ID dropped": 3
+  },
+  "borderline_repeats": {
+    "v2": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other"
+    ],
+    "v3": [
+      "payment",
+      "payment",
+      "payment",
+      "payment",
+      "payment"
+    ]
+  }
+}

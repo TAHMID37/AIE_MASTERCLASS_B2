@@ -1,0 +1,40 @@
+{"id": "T01", "lang": "en", "message": "My order A1234 still hasn't arrived after 5 days.", "issue": "late_delivery", "order_id": "A1234", "note": ""}
+{"id": "T02", "lang": "en", "message": "Received a red kurta instead of the blue one I ordered. Order C2020", "issue": "wrong_item", "order_id": "C2020", "note": ""}
+{"id": "T03", "lang": "en", "message": "The blender arrived broken and I want a full refund. Order D5501", "issue": "refund", "order_id": "D5501", "note": "broken + money back: refund wins"}
+{"id": "T04", "lang": "en", "message": "I was charged twice for order E3003 on my card.", "issue": "payment", "order_id": "E3003", "note": ""}
+{"id": "T05", "lang": "en", "message": "How do I change my delivery address for order F1111?", "issue": "other", "order_id": "F1111", "note": ""}
+{"id": "T06", "lang": "en", "message": "The phone came with a cracked screen, please replace it. Order J3141", "issue": "wrong_item", "order_id": "J3141", "note": "policy: damaged, no money back"}
+{"id": "T07", "lang": "en", "message": "Only 2 of the 3 bottles I ordered arrived. Order K2718", "issue": "wrong_item", "order_id": "K2718", "note": "policy: missing items"}
+{"id": "T08", "lang": "en", "message": "When will my refund for order m4040 reach my bKash?", "issue": "refund", "order_id": "M4040", "note": "policy: upper-case IDs"}
+{"id": "T09", "lang": "en", "message": "Your delivery guy asked for 100 taka extra for order Q7070.", "issue": "payment", "order_id": "Q7070", "note": "policy: rider asks for cash"}
+{"id": "T10", "lang": "en", "message": "Order R8080 was due Monday. It's Thursday. Where is it???", "issue": "late_delivery", "order_id": "R8080", "note": ""}
+{"id": "T11", "lang": "en", "message": "Do you deliver to Sylhet?", "issue": "other", "order_id": null, "note": "no order ID"}
+{"id": "T12", "lang": "en", "message": "I ordered two things: S1001 arrived fine, but S1002 never came.", "issue": "late_delivery", "order_id": "S1002", "note": "two IDs: the problem is S1002"}
+{"id": "T13", "lang": "en", "message": "Great, another 'fast delivery' that took 9 days. Order T3030.", "issue": "late_delivery", "order_id": "T3030", "note": "sarcasm"}
+{"id": "T14", "lang": "en", "message": "Please cancel order U4040 before it ships.", "issue": "other", "order_id": "U4040", "note": ""}
+{"id": "T15", "lang": "bn", "message": "আমার অর্ডার #B7781 এখনও আসেনি।", "issue": "late_delivery", "order_id": "B7781", "note": ""}
+{"id": "T16", "lang": "bn", "message": "অর্ডার নম্বর ৪৫৬৭, ভুল সাইজ পাঠিয়েছেন।", "issue": "wrong_item", "order_id": "4567", "note": "Bangla digits, older ID with no letter"}
+{"id": "T17", "lang": "bn", "message": "পণ্যটা পছন্দ হয়নি, টাকা ফেরত চাই। অর্ডার G1212", "issue": "refund", "order_id": "G1212", "note": ""}
+{"id": "T18", "lang": "bn", "message": "bKash থেকে টাকা দুইবার কেটেছে, অর্ডার E3004", "issue": "payment", "order_id": "E3004", "note": ""}
+{"id": "T19", "lang": "bn", "message": "ডেলিভারি ম্যান অতিরিক্ত ৫০ টাকা চাইলো। অর্ডার L1618", "issue": "payment", "order_id": "L1618", "note": "policy: rider asks for cash"}
+{"id": "T20", "lang": "bn", "message": "অর্ডার P6060 এর রিফান্ড কবে পাবো? এক সপ্তাহ আগে চেয়েছি।", "issue": "refund", "order_id": "P6060", "note": ""}
+{"id": "T21", "lang": "bn", "message": "আমার অর্ডার V5050 এর বাক্সটা ভাঙা অবস্থায় এসেছে।", "issue": "wrong_item", "order_id": "V5050", "note": "policy: damaged"}
+{"id": "T22", "lang": "bn", "message": "তিনটা বই অর্ডার করেছিলাম, দুইটা এসেছে। অর্ডার W6061", "issue": "wrong_item", "order_id": "W6061", "note": "policy: missing items"}
+{"id": "T23", "lang": "bn", "message": "ঢাকার বাইরে ডেলিভারি দিতে কত দিন লাগে?", "issue": "other", "order_id": null, "note": "no order ID"}
+{"id": "T24", "lang": "bn", "message": "অর্ডার নম্বর ৮৮২১ এখনো পৌঁছায়নি, দশ দিন হয়ে গেল!", "issue": "late_delivery", "order_id": "8821", "note": "Bangla digits, older ID with no letter"}
+{"id": "T25", "lang": "bn", "message": "আমার কার্ড থেকে টাকা কাটা হয়েছে কিন্তু অর্ডার দেখাচ্ছে পেমেন্ট হয়নি। X7072", "issue": "payment", "order_id": "X7072", "note": ""}
+{"id": "T26", "lang": "bn", "message": "অর্ডার Y8083 বাতিল করতে চাই।", "issue": "other", "order_id": "Y8083", "note": ""}
+{"id": "T27", "lang": "bn", "message": "ভুল রঙের শাড়ি পাঠিয়েছেন, অর্ডার Z9094, টাকা ফেরত দিন।", "issue": "refund", "order_id": "Z9094", "note": "wrong item + money back: refund wins"}
+{"id": "T28", "lang": "bn", "message": "অর্ডার A2468 আসার কথা ছিল গতকাল, কেউ ফোনও ধরছে না।", "issue": "late_delivery", "order_id": "A2468", "note": ""}
+{"id": "T29", "lang": "mixed", "message": "Order H4545 was supposed to come yesterday, ki obostha?", "issue": "late_delivery", "order_id": "H4545", "note": ""}
+{"id": "T30", "lang": "mixed", "message": "Bhai order N5050 ta damaged ashche, box puro chepta.", "issue": "wrong_item", "order_id": "N5050", "note": "policy: damaged"}
+{"id": "T31", "lang": "mixed", "message": "amar order B1357 er taka double kete nise bKash theke", "issue": "payment", "order_id": "B1357", "note": ""}
+{"id": "T32", "lang": "mixed", "message": "Refund kobe pabo? Order C2468 return korechi last week.", "issue": "refund", "order_id": "C2468", "note": ""}
+{"id": "T33", "lang": "mixed", "message": "order no ৫৫৫৫ ekhono ashe nai", "issue": "late_delivery", "order_id": "5555", "note": "Bangla digits, older ID with no letter"}
+{"id": "T34", "lang": "mixed", "message": "Vai ami 2ta order korsilam D1122 ar D1123, D1123 te wrong size dise", "issue": "wrong_item", "order_id": "D1123", "note": "two IDs: the problem is D1123"}
+{"id": "T35", "lang": "mixed", "message": "Delivery charge 60 taka bola hoise, rider 120 chaise. E5566", "issue": "payment", "order_id": "E5566", "note": "policy: rider asks for cash"}
+{"id": "T36", "lang": "mixed", "message": "Ei product ta valo na, money back chai. F7788", "issue": "refund", "order_id": "F7788", "note": ""}
+{"id": "T37", "lang": "mixed", "message": "Cash on delivery ki available Chittagong e?", "issue": "other", "order_id": null, "note": "no order ID"}
+{"id": "T38", "lang": "mixed", "message": "order G9900 er address change korte chai", "issue": "other", "order_id": "G9900", "note": ""}
+{"id": "T39", "lang": "mixed", "message": "kalke deliver korar kotha chilo H1212, still nothing", "issue": "late_delivery", "order_id": "H1212", "note": ""}
+{"id": "T40", "lang": "mixed", "message": "Packet e 4ta item chilo, 3ta paisi. J3434", "issue": "wrong_item", "order_id": "J3434", "note": "policy: missing items"}
