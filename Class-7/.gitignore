@@ -1,0 +1,4 @@
+qdrant_db/
+tiny_store/
+models_cache/
+__pycache__/

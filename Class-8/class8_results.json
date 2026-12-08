@@ -1,0 +1,140 @@
+{
+ "retrieval": [
+  {
+   "k": 1,
+   "hit": 0.727,
+   "recall": 0.682,
+   "mrr": 0.727
+  },
+  {
+   "k": 3,
+   "hit": 0.909,
+   "recall": 0.879,
+   "mrr": 0.808
+  },
+  {
+   "k": 5,
+   "hit": 0.909,
+   "recall": 0.879,
+   "mrr": 0.808
+  },
+  {
+   "k": 10,
+   "hit": 0.939,
+   "recall": 0.924,
+   "mrr": 0.813
+  }
+ ],
+ "grid_v1": {
+  "complete|correct": 27,
+  "complete|abstained": 0,
+  "complete|wrong or incomplete": 0,
+  "complete|format error": 1,
+  "partial|correct": 0,
+  "partial|abstained": 0,
+  "partial|wrong or incomplete": 2,
+  "partial|format error": 0,
+  "miss|correct": 0,
+  "miss|abstained": 2,
+  "miss|wrong or incomplete": 1,
+  "miss|format error": 0
+ },
+ "wrong_language_v1": [
+  "Q14",
+  "Q19",
+  "Q20",
+  "Q22",
+  "Q24",
+  "Q27",
+  "Q35"
+ ],
+ "trap": {
+  "answer": "আপনি ফোনটি ৩০ দিনের মধ্যে ফেরত দিতে পারেন।",
+  "citations": [
+   1
+  ],
+  "cited_chunk": "returns_2025#0"
+ },
+ "versions": [
+  {
+   "name": "v1, k=3",
+   "correct": 27,
+   "answerable": 33,
+   "abstained": 2,
+   "wrong": 3,
+   "format_errors": 1,
+   "unanswerable_ok": 3,
+   "hallucinated": 0,
+   "wrong_language": 7,
+   "cites_ok": 27,
+   "tokens": 20480,
+   "cost": 0.004011,
+   "cost_per_correct": 0.0001486
+  },
+  {
+   "name": "v1, k=5",
+   "correct": 27,
+   "answerable": 33,
+   "abstained": 2,
+   "wrong": 3,
+   "format_errors": 1,
+   "unanswerable_ok": 3,
+   "hallucinated": 0,
+   "wrong_language": 9,
+   "cites_ok": 27,
+   "tokens": 24929,
+   "cost": 0.004775,
+   "cost_per_correct": 0.0001769
+  },
+  {
+   "name": "v2, k=3",
+   "correct": 23,
+   "answerable": 33,
+   "abstained": 2,
+   "wrong": 3,
+   "format_errors": 5,
+   "unanswerable_ok": 3,
+   "hallucinated": 0,
+   "wrong_language": 0,
+   "cites_ok": 23,
+   "tokens": 19057,
+   "cost": 0.003713,
+   "cost_per_correct": 0.0001614
+  },
+  {
+   "name": "v3, k=3",
+   "correct": 28,
+   "answerable": 33,
+   "abstained": 2,
+   "wrong": 3,
+   "format_errors": 0,
+   "unanswerable_ok": 3,
+   "hallucinated": 0,
+   "wrong_language": 2,
+   "cites_ok": 28,
+   "tokens": 23290,
+   "cost": 0.004523,
+   "cost_per_correct": 0.0001615
+  }
+ ],
+ "q27_repeats": {
+  "v1": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "v2": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "v3": [
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}

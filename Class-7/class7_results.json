@@ -1,0 +1,244 @@
+{
+ "archived_first": true,
+ "broken": {
+  "fixed 250": 9,
+  "fixed 250, overlap 50": 0,
+  "by section": 0
+ },
+ "chunking": {
+  "fixed 250": {
+   "hit1": 12,
+   "hit3": 17,
+   "n": 30,
+   "chars": 710,
+   "by_lang": {
+    "en": [
+     8,
+     12
+    ],
+    "bn": [
+     5,
+     10
+    ],
+    "mixed": [
+     4,
+     8
+    ]
+   }
+  },
+  "fixed 250, overlap 50": {
+   "hit1": 16,
+   "hit3": 23,
+   "n": 30,
+   "chars": 727,
+   "by_lang": {
+    "en": [
+     10,
+     12
+    ],
+    "bn": [
+     9,
+     10
+    ],
+    "mixed": [
+     4,
+     8
+    ]
+   }
+  },
+  "by section": {
+   "hit1": 20,
+   "hit3": 27,
+   "n": 30,
+   "chars": 695,
+   "by_lang": {
+    "en": [
+     12,
+     12
+    ],
+    "bn": [
+     9,
+     10
+    ],
+    "mixed": [
+     6,
+     8
+    ]
+   }
+  }
+ },
+ "models": {
+  "English static (8M)": {
+   "hit1": 14,
+   "hit3": 19,
+   "n": 30,
+   "chars": 664,
+   "by_lang": {
+    "en": [
+     10,
+     12
+    ],
+    "bn": [
+     6,
+     10
+    ],
+    "mixed": [
+     3,
+     8
+    ]
+   },
+   "embed_ms": 1.5
+  },
+  "Multilingual static (128M)": {
+   "hit1": 20,
+   "hit3": 27,
+   "n": 30,
+   "chars": 695,
+   "by_lang": {
+    "en": [
+     12,
+     12
+    ],
+    "bn": [
+     9,
+     10
+    ],
+    "mixed": [
+     6,
+     8
+    ]
+   },
+   "embed_ms": 5.1
+  },
+  "Multilingual MiniLM": {
+   "hit1": 14,
+   "hit3": 24,
+   "n": 30,
+   "chars": 663,
+   "by_lang": {
+    "en": [
+     12,
+     12
+    ],
+    "bn": [
+     7,
+     10
+    ],
+    "mixed": [
+     5,
+     8
+    ]
+   },
+   "embed_ms": 1058.6
+  }
+ },
+ "misses": [
+  {
+   "id": "Q20",
+   "lang": "bn",
+   "question": "কার্ডে পেমেন্ট করলে রিফান্ড আসতে কত দিন লাগে?",
+   "top": [
+    "points_bn",
+    "delivery_problems_bn",
+    "delivery_problems_bn"
+   ]
+  },
+  {
+   "id": "Q23",
+   "lang": "mixed",
+   "question": "order cancel korte chai, ekhono ship hoy nai",
+   "top": [
+    "refunds",
+    "delivery",
+    "delivery"
+   ]
+  },
+  {
+   "id": "Q27",
+   "lang": "mixed",
+   "question": "parcel late hocche, kobe complain korbo?",
+   "top": [
+    "returns",
+    "delivery",
+    "returns_2025"
+   ]
+  }
+ ],
+ "indexes": [
+  {
+   "index": "Flat (exact)",
+   "setting": "",
+   "recall": 1.0,
+   "ms": 0.719,
+   "mb": 102.4,
+   "build_s": 0.0
+  },
+  {
+   "index": "IVF, 1024 lists",
+   "setting": "nprobe 1",
+   "recall": 0.654,
+   "ms": 0.019,
+   "mb": 104.3,
+   "build_s": 8.3
+  },
+  {
+   "index": "IVF, 1024 lists",
+   "setting": "nprobe 8",
+   "recall": 0.927,
+   "ms": 0.058,
+   "mb": 104.3,
+   "build_s": 8.3
+  },
+  {
+   "index": "IVF, 1024 lists",
+   "setting": "nprobe 32",
+   "recall": 0.979,
+   "ms": 0.17,
+   "mb": 104.3,
+   "build_s": 8.3
+  },
+  {
+   "index": "HNSW, M=32",
+   "setting": "efSearch 16",
+   "recall": 0.943,
+   "ms": 0.057,
+   "mb": 129.6,
+   "build_s": 10.8
+  },
+  {
+   "index": "HNSW, M=32",
+   "setting": "efSearch 64",
+   "recall": 0.984,
+   "ms": 0.145,
+   "mb": 129.6,
+   "build_s": 10.8
+  },
+  {
+   "index": "HNSW, M=32",
+   "setting": "efSearch 256",
+   "recall": 0.997,
+   "ms": 0.479,
+   "mb": 129.6,
+   "build_s": 10.8
+  },
+  {
+   "index": "Scalar quantised, 8-bit",
+   "setting": "",
+   "recall": 0.991,
+   "ms": 2.782,
+   "mb": 25.6,
+   "build_s": 0.1
+  },
+  {
+   "index": "Product quantised, 32 bytes",
+   "setting": "",
+   "recall": 0.629,
+   "ms": 0.782,
+   "mb": 3.5,
+   "build_s": 9.6
+  }
+ ],
+ "q27_without_filter": false,
+ "q27_with_lang_filter": false,
+ "date": "2026-12-01"
+}

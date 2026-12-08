@@ -1,0 +1,30 @@
+{"id": "Q01", "lang": "en", "question": "How much is delivery to Sylhet?", "doc": "delivery", "evidence": "Delivery outside Dhaka costs 120 Tk"}
+{"id": "Q02", "lang": "en", "question": "Can I get my order the same day in Dhaka?", "doc": "delivery", "evidence": "Express same-day delivery is available inside Dhaka city only"}
+{"id": "Q03", "lang": "en", "question": "How many days do I have to return a phone?", "doc": "returns", "evidence": "Electronics can be returned within 7 days of delivery"}
+{"id": "Q04", "lang": "en", "question": "Do I pay anything if I return something because I changed my mind?", "doc": "returns", "evidence": "a return charge of 80 Tk"}
+{"id": "Q05", "lang": "en", "question": "When will my bKash refund arrive?", "doc": "refunds", "evidence": "bKash and Nagad refunds arrive within 3 working days"}
+{"id": "Q06", "lang": "en", "question": "I paid cash on delivery. How do I get my money back?", "doc": "refunds", "evidence": "we cannot give cash back"}
+{"id": "Q07", "lang": "en", "question": "I was charged twice for one order.", "doc": "payments", "evidence": "reversed automatically within 5 working days"}
+{"id": "Q08", "lang": "en", "question": "Is there an instalment plan with no interest?", "doc": "payments", "evidence": "EMI for 3 or 6 months has no interest"}
+{"id": "Q09", "lang": "en", "question": "I forgot my password.", "doc": "account", "evidence": "We send a 6-digit code by SMS"}
+{"id": "Q10", "lang": "en", "question": "Someone phoned asking for my OTP. Is that ShopBD?", "doc": "account", "evidence": "will never ask for your password, your OTP code or your bKash PIN"}
+{"id": "Q11", "lang": "en", "question": "My TV stopped working after a power surge. Is that covered by the warranty?", "doc": "warranty", "evidence": "burnt circuits from unstable electricity"}
+{"id": "Q12", "lang": "en", "question": "How many points do I earn when I shop?", "doc": "points_bn", "evidence": "প্রতি ১০০ টাকার কেনাকাটায় ১ পয়েন্ট পাবেন"}
+{"id": "Q13", "lang": "bn", "question": "অর্ডার শিপ হয়ে গেলে কি বাতিল করা যাবে?", "doc": "cancel_bn", "evidence": "অর্ডার শিপ হয়ে গেলে অ্যাপ থেকে আর বাতিল করা যায় না"}
+{"id": "Q14", "lang": "bn", "question": "ডেলিভারির ঠিকানা কতক্ষণের মধ্যে বদলানো যায়?", "doc": "cancel_bn", "evidence": "অর্ডার করার ২ ঘণ্টার মধ্যে ডেলিভারির ঠিকানা পরিবর্তন করা যায়"}
+{"id": "Q15", "lang": "bn", "question": "রাইডার বাড়তি টাকা চাইছে, কী করব?", "doc": "delivery_problems_bn", "evidence": "কেউ বাড়তি টাকা চাইলে টাকা দেবেন না"}
+{"id": "Q16", "lang": "bn", "question": "পার্সেলের বাক্স ভেজা ছিল, এখন কী করা উচিত?", "doc": "delivery_problems_bn", "evidence": "রাইডারের সামনেই খুলে দেখুন"}
+{"id": "Q17", "lang": "bn", "question": "পয়েন্টের মেয়াদ কতদিন থাকে?", "doc": "points_bn", "evidence": "পয়েন্টের মেয়াদ ১২ মাস"}
+{"id": "Q18", "lang": "bn", "question": "১০০ পয়েন্টে কত টাকা ছাড় পাব?", "doc": "points_bn", "evidence": "১০০ পয়েন্ট দিয়ে ৫০ টাকা ছাড় পাওয়া যায়"}
+{"id": "Q19", "lang": "bn", "question": "শুক্রবার হটলাইন কখন খোলা থাকে?", "doc": "contact_bn", "evidence": "শুক্রবার হটলাইন খোলা থাকে বিকেল ৩টা থেকে রাত ১০টা পর্যন্ত"}
+{"id": "Q20", "lang": "bn", "question": "কার্ডে পেমেন্ট করলে রিফান্ড আসতে কত দিন লাগে?", "doc": "refunds", "evidence": "Card refunds take 7 to 10 working days"}
+{"id": "Q21", "lang": "bn", "question": "ঢাকার বাইরে ডেলিভারি চার্জ কত?", "doc": "delivery", "evidence": "Delivery outside Dhaka costs 120 Tk"}
+{"id": "Q22", "lang": "bn", "question": "অ্যাপে ডেলিভার্ড দেখাচ্ছে কিন্তু আমি পার্সেল পাইনি।", "doc": "delivery_problems_bn", "evidence": "৪৮ ঘণ্টার মধ্যে জানাতে হবে"}
+{"id": "Q23", "lang": "mixed", "question": "order cancel korte chai, ekhono ship hoy nai", "doc": "cancel_bn", "evidence": "অর্ডার শিপ হওয়ার আগে অ্যাপ থেকেই বাতিল করা যায়"}
+{"id": "Q24", "lang": "mixed", "question": "cash on delivery koto taka porjonto kora jay?", "doc": "payments", "evidence": "for orders up to 20,000 Tk"}
+{"id": "Q25", "lang": "mixed", "question": "refund er taka ekhono ashe nai", "doc": "refunds", "evidence": "If the refund has not arrived after the time above"}
+{"id": "Q26", "lang": "mixed", "question": "laptop er warranty claim kivabe korbo?", "doc": "warranty", "evidence": "tap Warranty Claim"}
+{"id": "Q27", "lang": "mixed", "question": "parcel late hocche, kobe complain korbo?", "doc": "delivery_problems_bn", "evidence": "প্রতিশ্রুত তারিখের পরে আরও ২ দিন অপেক্ষা করুন"}
+{"id": "Q28", "lang": "mixed", "question": "account delete korle amar points thakbe?", "doc": "account", "evidence": "Your order history and ShopBD points are removed permanently"}
+{"id": "Q29", "lang": "mixed", "question": "jama size e boro hoise, change kora jabe?", "doc": "returns", "evidence": "you can ask for a different size instead of a refund"}
+{"id": "Q30", "lang": "mixed", "question": "live chat ki raate khola thake?", "doc": "contact_bn", "evidence": "লাইভ চ্যাট ২৪ ঘণ্টা খোলা থাকে"}

@@ -1,0 +1,8 @@
+# AI Engineering MasterClass - Class 8
+groq>=1.7
+python-dotenv>=1.0
+requests>=2.32
+numpy>=1.26
+model2vec>=0.4
+matplotlib>=3.8
+ipykernel>=6.29
